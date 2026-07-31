@@ -118,23 +118,23 @@ export const REVIEW = {
 };
 
 export const CONTACT = [
-  { key: "address", value: "Address: 123 Main Street, Paris, France, 345678" },
-  { key: "phone", value: "Phone: 123-456-7890" },
-  { key: "email", value: "Email: contact@restaurant.com" },
+  { key: "address", value: "Address: Bingerville, Abidjan, Côte d'Ivoire" },
+  { key: "phone", value: "Phone: +225 0706528067" },
+  { key: "email", value: "Email: amienfabien@gmail.com" },
 ];
 
 export const SOCIAL_MEDIA_LINKS = [
   {
-    href: "https://x.com/",
+    href: "https://www.facebook.com/profile.php?id=61565496757742",
     icon: <FaFacebook fontSize={30} className="hover:opacity-80" />,
   },
 
   {
-    href: "https://x.com/",
+    href: "https://www.instagram.com/christ.vmienn2?igsh=MTV4YW4xa2Vlc2J6ZQ==",
     icon: <FaInstagram fontSize={30} className="hover:opacity-80" />,
   },
   {
-    href: "https://x.com/",
+    href: "https://x.com/christ_amien",
     icon: <FaXTwitter fontSize={30} className="hover:opacity-80" />,
   },
 ];
